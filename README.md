@@ -166,8 +166,7 @@ GitHub: https://github.com/Geetha-12345
 ![Update Task](screenshots/05-postman-update-task.png)
 
 ### 6. Delete Task API
-![Delete Task](screenshots/06-postman-delete.task.png)
-
+![Delete Task](screenshots/06-postman-delete-task.png)
 ### 7. GitHub Repository
 ![GitHub](screenshots/07-github-repository.png)
 ## AI Development Experience – Code0
