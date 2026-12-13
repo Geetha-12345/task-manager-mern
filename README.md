@@ -183,4 +183,3 @@ The following activities were performed using Code0:
 5. Code quality and future improvements review.
 
 Detailed Code0 activities are documented in [CODE0-DOCUMENTATION.md](CODE0-DOCUMENTATION.md).
-├── CODE0-DOCUMENTATION.md
