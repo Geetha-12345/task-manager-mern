@@ -8,7 +8,7 @@ function App() {
   const [editingId, setEditingId] = useState(null);
   const [editTitle, setEditTitle] = useState("");
 
-  const API = "http://localhost:5000/tasks";
+  const API = "https://task-manager-mern-2u2h.onrender.com/tasks";
 
    const fetchTasks = async () => {
   try {
