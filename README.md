@@ -146,3 +146,27 @@ GitHub: https://github.com/Geetha-12345
 ---
 
 **Project:** MERN Stack Task Manager Application
+
+
+## Application Screenshots
+
+### 1. Homepage
+![Homepage](screenshots/01-homepage.png)
+
+### 2. Edit Tasks
+![Edit Tasks](screenshots/02-edit-tasks.png)
+
+### 3. Get Tasks API
+![Get Tasks](screenshots/03-postman-get-tasks.png)
+
+### 4. Create Task API
+![Create Task](screenshots/04-postman-create-task.png)
+
+### 5. Update Task API
+![Update Task](screenshots/05-postman-update-task.png)
+
+### 6. Delete Task API
+![Delete Task](screenshots/06-postman-delete.task.png)
+
+### 7. GitHub Repository
+![GitHub](screenshots/07-github-repository.png)
