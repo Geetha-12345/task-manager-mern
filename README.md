@@ -170,3 +170,17 @@ GitHub: https://github.com/Geetha-12345
 
 ### 7. GitHub Repository
 ![GitHub](screenshots/07-github-repository.png)
+## AI Development Experience – Code0
+
+Code0 VS Code Extension was used during development to assist with project understanding, code review, validation, debugging, and documentation.
+
+The following activities were performed using Code0:
+
+1. Repository structure analysis.
+2. Frontend and backend validation review.
+3. API routes and CRUD functionality review.
+4. Environment configuration and security review.
+5. Code quality and future improvements review.
+
+Detailed Code0 activities are documented in [CODE0-DOCUMENTATION.md](CODE0-DOCUMENTATION.md).
+├── CODE0-DOCUMENTATION.md
